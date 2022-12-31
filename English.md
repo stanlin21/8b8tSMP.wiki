@@ -50,3 +50,17 @@
 * `/tpy` - Accept a teleport request
 * `/tpdeny` - Deny a teleport request
 * `/tpahere [player]` - Request for the specified player to teleport to you
+## WARPS
+* `/warp [name]` - Teleport to a warp
+* `/warps` - See the list of all the warps available
+## Chat
+* `/msg|whisper|w [player] [message]` - Send a private message to a player
+* `/reply|r [message]` - Reply to the last person who sent you a message
+* `/msgtoogle` - Enable or disable the private messages
+## Economy
+* `/balance|money` - See the current amount of money you have
+* `/balancetop` - See the top 10 of the players with the most money
+* `/pay [player] amount` - Pay someone a specific amount of money
+## Shop
+* `/ah` - See the public shop where you can sell and buy things to other players
+* `/ah sell [price]` - Sell the object you have in your hand
