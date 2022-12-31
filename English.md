@@ -19,3 +19,12 @@
 * `/team warp [password]` - Warp to a location set by your team
 * `/team echest` - Open your team's ender chest
 * `/team help` - Provides a personalised help page, which will only show the commands that the user has access to
+## Homes
+* `/sethome [name]` - Create a Home
+* `/home [name]` - Teleport to a Home
+* `/delhome [delhome]` - Delete a Home  
+## TPA
+* `/tpa [player]` - Request to teleport to the specified player
+* `/tpy` - Accept a teleport request
+* `/tpdeny` - Deny a teleport request
+* `/tpahere [player]` - Request for the specified player to teleport to you
