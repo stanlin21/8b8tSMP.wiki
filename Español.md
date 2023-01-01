@@ -68,4 +68,3 @@
 * `/shop` - Abrir la tienda del servidor 
 
 
-Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator
