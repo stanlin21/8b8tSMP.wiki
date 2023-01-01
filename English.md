@@ -63,4 +63,6 @@
 * `/pay [player] amount` - Pay someone a specific amount of money
 ## Shop
 * `/ah` - See the public shop where you can sell and buy things to other players
-* `/ah sell [price]` - Sell the object you have in your hand
+* `/ah sell [price] [amount]` - Sell the object you have in your hand
+* `/ah cancel` - Cancel the items you are selling
+* `/shop` - Open the server's shop 
