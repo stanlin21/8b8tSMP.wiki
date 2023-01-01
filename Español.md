@@ -1,0 +1,71 @@
+# Comandos del servidor
+## Marcador
+* `/asb toggle on` - activa el cuadro de estadisticas
+* `/asb toggle off` - desactiva el cuadro de estadisticas
+## Protecciones
+* `/ps get [block]` - Obtén una protección. Se puede conseguir con minecoins.
+* `/ps info members|owners|flags` - Usa este comando dentro de una región para ver más información sobre ella.
+* `/ps add|remove [playername]` - Utiliza este comando para añadir o eliminar un miembro de tu región protegida.
+* `/ps addowner|removeowner [playername]` - Utilice este comando para añadir o eliminar un propietario de su región protegida.
+* `/ps flag [flag] [value|null|default]` - Permite a los jugadores establecer las banderas de sus regiones.
+* `/ps rent [lease|rent|stopleasing|stoprenting]` - Permite a los jugadores alquilar sus propias regiones y alquilar otras regiones.
+* `/ps tax` - Permite a los jugadores pagar y gestionar el pago de impuestos.
+* `/ps buy` - Compra la región en la que te encuentras.
+* `/ps sell [price|stop]` - Vende la región en la que te encuentras.
+* `/ps hide` - Utilice este comando para ocultar su bloque de piedras de protección.
+* `/ps unhide` - Usa este comando para desocultar tu bloque de piedras de protección.
+* `/ps name [name|none]` - Pon un apodo a tu región para identificarla fácilmente.
+* `/ps home [name/id (opcional)]` - Te teletransporta a una de las regiones protegidas que posees.
+* `/ps sethome` - Establece la ubicación de una región propia.
+* `/ps tp [id/jugador] [num (opcional)]` - Te teletransporta a una región, o a una de las regiones de un jugador dado.
+* `/ps toggle|on|off` - Utiliza este comando para activar o desactivar la colocación de bloques de piedras de protección para ti.
+* `/ps view` - Utiliza este comando para ver los límites de la región.
+* `/ps unclaim [id (opcional)]` - Usa este comando para recoger una piedra de protección colocada y eliminar la región.
+* `/ps priority [number|null]` - Usa este comando para establecer la prioridad de tu región.
+* `/ps list [playername (opcional)]` - Lista las regiones que posees tú u otro jugador.
+* `/ps count [playername (opcional)]` - Cuenta el número de regiones que posee usted u otro jugador.
+* `/ps merge` - Fusiona la región en la que estás con una región vecina.
+## Equipos
+* `/team join` - Se une al equipo especificado.
+* `/team create` - Crea un nuevo equipo con ese nombre
+* `/team leave` - Abandona el equipo actual
+* `/team home` - Teletransporta al equipo a su casa
+* `/team chat` [message] - Si se incluye un mensaje, enviará un único mensaje al chat del equipo, si no se incluye ningún mensaje el jugador será movido al chat del equipo (todos los mensajes posteriores irán allí)
+* `/team info [team/player]` - Proporciona información sobre el equipo o el equipo en el que está el jugador especificado.
+* `/team top` - Ver los mejores equipos
+* `/team baltop` - Ver los equipos más ricos
+* `/team rank [team]` - Ver la clasificación de un equipo
+* `/team bal` - Ver el balance de tu equipo
+* `/team deposit` - Deposita dinero en el balance del equipo
+* `/team allychat [message]` - Envía un mensaje que sólo pueden ver los aliados del equipo
+* `/team warp [password]` - Ir a un lugar determinado por tu equipo
+* `/team echest` - Abre el cofre de ender de tu equipo
+* `/team help` - Proporciona una página de ayuda personalizada, que sólo mostrará los comandos a los que el usuario tiene acceso.
+## Homes
+* `/sethome [nombre]` - Crea una Casa
+* `/home [nombre]` - Teletransportarse a una Home
+* `/delhome [delhome]` - Borrar una Casa  
+## TPA
+* `/tpa [player]` - Solicitud para teletransportarse al jugador especificado
+* `/tpy` - Aceptar una petición de teletransporte
+* `/tpdeny` - Denegar una petición de teletransporte
+* `/tpahere [player]` - Solicitar teletransportarse al jugador especificado
+## WARPS
+* `/warp [nombre]` - Teletransportarse a un warp
+* `/warps` - Ver la lista de todos los warps disponibles
+## Chat
+* `/msg|whisper|w [jugador] [mensaje]` - Enviar un mensaje privado a un jugador
+* `/reply|r [message]` - Responder a la última persona que te envió un mensaje
+* `/msgtoogle` - Activar o desactivar los mensajes privados
+## Economía
+* `/balance|money` - Ver la cantidad actual de dinero que tienes
+* `/balancetop` - Ver el top 10 de los jugadores con más dinero
+* `/pay [player] amount` - Pagar a alguien una cantidad específica de dinero
+## Tienda
+* `/ah` - Ver la tienda pública donde puedes vender y comprar cosas a otros jugadores
+* `/ah sell [price] [amount]` - Vender el objeto que tienes en la mano
+* `/ah cancel` - Cancelar los objetos que estás vendiendo
+* `/shop` - Abrir la tienda del servidor 
+
+
+Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator
