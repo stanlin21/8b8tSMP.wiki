@@ -40,17 +40,16 @@
 * `/team allychat [message]` - Envía un mensaje que sólo pueden ver los aliados del equipo
 * `/team warp [password]` - Ir a un lugar determinado por tu equipo
 * `/team echest` - Abre el cofre de ender de tu equipo
-* `/team help` - Proporciona una página de ayuda personalizada, que sólo mostrará los comandos a los que el usuario tiene acceso.
 ## Homes
-* `/sethome [nombre]` - Crea una Casa
+* `/sethome [nombre]` - Crea una Home
 * `/home [nombre]` - Teletransportarse a una Home
-* `/delhome [delhome]` - Borrar una Casa  
+* `/delhome [delhome]` - Borrar una Home
 ## TPA
 * `/tpa [player]` - Solicitud para teletransportarse al jugador especificado
 * `/tpy` - Aceptar una petición de teletransporte
 * `/tpdeny` - Denegar una petición de teletransporte
 * `/tpahere [player]` - Solicitar teletransportarse al jugador especificado
-## WARPS
+## Warps
 * `/warp [nombre]` - Teletransportarse a un warp
 * `/warps` - Ver la lista de todos los warps disponibles
 ## Chat
@@ -63,7 +62,7 @@
 * `/pay [player] amount` - Pagar a alguien una cantidad específica de dinero
 ## Tienda
 * `/ah` - Ver la tienda pública donde puedes vender y comprar cosas a otros jugadores
-* `/ah sell [price] [amount]` - Vender el objeto que tienes en la mano
+* `/ah sell [price] [cantidad]` - Vender el objeto que tienes en la mano y la cantidad
 * `/ah cancel` - Cancelar los objetos que estás vendiendo
 * `/shop` - Abrir la tienda del servidor 
 
