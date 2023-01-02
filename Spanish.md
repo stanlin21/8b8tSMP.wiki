@@ -1,3 +1,4 @@
+# Reglas
 # Comandos del servidor
 ## Marcador
 * `/asb toggle on` - activa el cuadro de estadisticas
