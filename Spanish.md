@@ -99,5 +99,5 @@
 * Hay varios bloques de radios por ejemplo: 8x8, 16x16, 32x32, 64x64 etc.
 ## Como agrego a un jugador a una proteccion?
 * Con `/ps add jugador`
-* Para quitarlo `ps remove jugador`
+* Para quitarlo `/ps remove jugador`
 
