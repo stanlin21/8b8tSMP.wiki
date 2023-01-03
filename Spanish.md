@@ -13,21 +13,21 @@
 **[2] No lagear el servidor**
 * [2A] No hacer maquinas de lag.
 * [2B] No sigas lageando si sabes que esta lageando.
-### [3] No abusar de bugs en el servidor
+**[3] No abusar de bugs en el servidor**
 * [3A] No abusar de cualquier bug en el servidor que te beneficie.
 * [3B] No usar ningun exploit que no este parcheado en el servidor, se te recompensara si le dices al owner el exploit.
-### [4] Puedes raidear, pero recomiendo esto
+**[4] Puedes raidear, pero recomiendo esto
 * [4A] No pongas los bloques al borde de tu proteccion, ponlos minimo con 2 bloques de distancia al borde.
-### [5] Puedes robar y traicionar a tus amigos
+**[5] Puedes robar y traicionar a tus amigos**
 * [5A] Ten cuidado en quien confias.
 * [5B] Puedes comprar protecciones con el comando `/ps get bloque` para que no te raideen tu base.
 * [5C] No le des permiso a cualquiera en tu proteccion asi no podran raidear.
 
 # Comandos del servidor
-## Marcador
+**Marcador**
 * `/asb toggle on` - activa el cuadro de estadisticas
 * `/asb toggle off` - desactiva el cuadro de estadisticas
-## Protecciones
+**Protecciones**
 * `/ps get [block]` - Obtén una protección. Se puede conseguir con minecoins.
 * `/ps info members|owners|flags` - Usa este comando dentro de una región para ver más información sobre ella.
 * `/ps add|remove [playername]` - Utiliza este comando para añadir o eliminar un miembro de tu región protegida.
@@ -50,7 +50,7 @@
 * `/ps list [playername (opcional)]` - Lista las regiones que posees tú u otro jugador.
 * `/ps count [playername (opcional)]` - Cuenta el número de regiones que posee usted u otro jugador.
 * `/ps merge` - Fusiona la región en la que estás con una región vecina.
-## Equipos
+**Equipos**
 * `/team join` - Se une al equipo especificado.
 * `/team create` - Crea un nuevo equipo con ese nombre
 * `/team leave` - Abandona el equipo actual
@@ -65,27 +65,27 @@
 * `/team allychat [message]` - Envía un mensaje que sólo pueden ver los aliados del equipo
 * `/team warp [password]` - Ir a un lugar determinado por tu equipo
 * `/team echest` - Abre el cofre de ender de tu equipo
-## Homes
+**Homes**
 * `/sethome [nombre]` - Crea una Home
 * `/home [nombre]` - Teletransportarse a una Home
 * `/delhome [delhome]` - Borrar una Home
-## TPA
+**TPA**
 * `/tpa [player]` - Solicitud para teletransportarse al jugador especificado
 * `/tpy` - Aceptar una petición de teletransporte
 * `/tpdeny` - Denegar una petición de teletransporte
 * `/tpahere [player]` - Solicitar teletransportarse al jugador especificado
-## Warps
+**Warps**
 * `/warp [nombre]` - Teletransportarse a un warp
 * `/warps` - Ver la lista de todos los warps disponibles
 ## Chat
 * `/msg|whisper|w [jugador] [mensaje]` - Enviar un mensaje privado a un jugador
 * `/reply|r [message]` - Responder a la última persona que te envió un mensaje
 * `/msgtoogle` - Activar o desactivar los mensajes privados
-## Economía
+**Economía**
 * `/balance|money` - Ver la cantidad actual de dinero que tienes
 * `/balancetop` - Ver el top 10 de los jugadores con más dinero
 * `/pay [player] amount` - Pagar a alguien una cantidad específica de dinero
-## Tienda
+**Tienda**
 * `/ah` - Ver la tienda pública donde puedes vender y comprar cosas a otros jugadores
 * `/ah sell [price] [cantidad]` - Vender el objeto que tienes en la mano y la cantidad
 * `/ah cancel` - Cancelar los objetos que estás vendiendo
@@ -94,10 +94,10 @@
 * Si [Votas ](https://minecraftservers.org/vote/644596) se te dará una recompensa de 5 extras homes y 1k minecoins, si vuelves a votar solo se te dará las 1k minecoins de nuevo.
 * Por cada hora que juegas se te da 1k minecoins.
 # Preguntas
-## Como compro una proteccion?
+**Como compro una proteccion?**
 * Con `/ps get radio`
 * Hay varios bloques de radios por ejemplo: 8x8, 16x16, 32x32, 64x64 etc.
-## Como agrego a un jugador a una proteccion?
+**Como agrego a un jugador a una proteccion?**
 * Con `/ps add jugador`
 * Para quitarlo `/ps remove jugador`
 
