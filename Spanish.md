@@ -5,11 +5,11 @@
 
 
 # Reglas
-### [1] No usar hacks en el servidor
+**[1] No usar hacks en el servidor**
 * [1A] No usar ningun tipo de mod o hack que te de ventaja
 * [1B] No usar bots como el baritone.
 * [1C] Se puede usar las schematicas mientras tu lo estes construyendo y no un bot (con el baritone).
-### [2] No lagear el servidor
+**[2] No lagear el servidor**
 * [2A] No hacer maquinas de lag.
 * [2B] No sigas lageando si sabes que esta lageando.
 ### [3] No abusar de bugs en el servidor
@@ -92,4 +92,11 @@
 # Recompensas
 * Si [Votas ](https://minecraftservers.org/vote/644596) se te dará una recompensa de 5 extras homes y 1k minecoins, si vuelves a votar solo se te dará las 1k minecoins de nuevo.
 * Por cada hora que juegas se te da 1k minecoins.
+# Preguntas
+## Como compro una proteccion?
+* Con `/ps get radio`
+* Hay varios bloques de radios por ejemplo: 8x8, 16x16, 32x32, 64x64 etc.
+## Como agrego a un jugador a una proteccion?
+* Con `/ps add jugador`
+* Para quitarlo `ps remove jugador`
 
