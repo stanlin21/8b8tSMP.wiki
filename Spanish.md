@@ -77,7 +77,7 @@
 **Warps**
 * `/warp [nombre]` - Teletransportarse a un warp
 * `/warps` - Ver la lista de todos los warps disponibles
-## Chat
+**Chat**
 * `/msg|whisper|w [jugador] [mensaje]` - Enviar un mensaje privado a un jugador
 * `/reply|r [message]` - Responder a la última persona que te envió un mensaje
 * `/msgtoogle` - Activar o desactivar los mensajes privados
