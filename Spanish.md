@@ -1,4 +1,4 @@
-# INDICE
+# Indice
 * [Reglas](https://github.com/stanlin21/8b8tSMP/wiki/Spanish#reglas)
 * [Comandos del Servidor](https://github.com/stanlin21/8b8tSMP/wiki/Spanish#comandos-del-servidor)
 * [Recompensas](https://github.com/stanlin21/8b8tSMP/wiki/Spanish#recompensas)
