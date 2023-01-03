@@ -83,5 +83,7 @@
 * `/ah sell [price] [cantidad]` - Vender el objeto que tienes en la mano y la cantidad
 * `/ah cancel` - Cancelar los objetos que estás vendiendo
 * `/shop` - Abrir la tienda del servidor 
-
+# Recompensas
+* Si [Votas ](https://minecraftservers.org/vote/644596) se te dará una recompensa de 5 extras homes y 1k minecoins, si vuelves a votar solo se te dará las 1k minecoins de nuevo.
+* Por cada hora que juegas se te da 1k minecoins.
 
