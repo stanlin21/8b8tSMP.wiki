@@ -22,6 +22,7 @@
 * [5A] Ten cuidado en quien confias.
 * [5B] Puedes comprar protecciones con el comando `/ps get bloque` para que no te raideen tu base.
 * [5C] No le des permiso a cualquiera en tu proteccion asi no podran raidear.
+**[6] No se pueden usar multicuentas ni nada que permita tener una doble identidad en el servidor**
 
 # Comandos del servidor
 **Marcador**
