@@ -10,15 +10,15 @@
 * [1A] No usar ningun tipo de mod o hack que te de ventaja
 * [1B] No usar bots como el baritone.
 * [1C] Se puede usar las schematicas mientras tu lo estes construyendo y no un bot (con el baritone).
-**[2] No lagear el servidor**
+* **[2] No lagear el servidor**
 * [2A] No hacer maquinas de lag.
 * [2B] No sigas lageando si sabes que esta lageando.
-**[3] No abusar de bugs en el servidor**
+* **[3] No abusar de bugs en el servidor**
 * [3A] No abusar de cualquier bug en el servidor que te beneficie.
 * [3B] No usar ningun exploit que no este parcheado en el servidor, se te recompensara si le dices al owner el exploit.
-**[4] Puedes raidear, pero recomiendo esto
+* **[4] Puedes raidear, pero recomiendo esto
 * [4A] No pongas los bloques al borde de tu proteccion, ponlos minimo con 2 bloques de distancia al borde. (si te raidean por mas de 3 bloques adentro de tu prote cuenta como un bug y el jugador que lo haya hecho sera llevado preso)
-**[5] Puedes robar y traicionar a tus amigos**
+* **[5] Puedes robar y traicionar a tus amigos**
 * [5A] Ten cuidado en quien confias.
 * [5B] Puedes comprar protecciones con el comando `/ps get bloque` para que no te raideen tu base.
 * [5C] No le des permiso a cualquiera en tu proteccion asi no podran raidear.
