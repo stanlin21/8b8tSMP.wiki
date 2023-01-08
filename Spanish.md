@@ -17,7 +17,7 @@
 * [3A] No abusar de cualquier bug en el servidor que te beneficie.
 * [3B] No usar ningun exploit que no este parcheado en el servidor, se te recompensara si le dices al owner el exploit.
 **[4] Puedes raidear, pero recomiendo esto
-* [4A] No pongas los bloques al borde de tu proteccion, ponlos minimo con 2 bloques de distancia al borde.
+* [4A] No pongas los bloques al borde de tu proteccion, ponlos minimo con 2 bloques de distancia al borde. (si te raidean por mas de 3 bloques adentro de tu prote cuenta como un bug y el jugador que lo haya hecho sera llevado preso)
 **[5] Puedes robar y traicionar a tus amigos**
 * [5A] Ten cuidado en quien confias.
 * [5B] Puedes comprar protecciones con el comando `/ps get bloque` para que no te raideen tu base.
